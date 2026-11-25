@@ -7,14 +7,18 @@ public class Main {
 
     public static void main(String[] args) {
         Arrayss arr= new Arrayss();
-        int []numbers={1,2,3,7,5};
-        int result= arr.linearSearch(numbers,8);
-
-        if(result!=-1)
-        System.out.println("Value found at index:"+result);
-        else
-            System.out.println("Value not found");
-       // arr.traversal(numbers);
+        int []numbers={7,2,3,12,6,7,1};
+        arr.shift_left_delete(numbers,1);
+        arr.traversal(numbers);
+     //   Arrays.sort(numbers);
+//      arr.traversal(numbers);
+//        int result= arr.binarySearch(numbers,9,0,numbers.length-1);
+//
+//        if(result!=-1)
+//        System.out.println("Value found at index:"+result);
+//        else
+//            System.out.println("Value not found");
+        //arr.traversal(numbers);
 
         //numbers[3]=9;
 //        int []numbers2=new int[4];
